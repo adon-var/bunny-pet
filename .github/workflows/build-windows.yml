@@ -20,10 +20,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-      - name: Generate Icon & Build BunnyPet.exe
+      - name: Build BunnyPet.exe
         shell: pwsh
         run: |
-          python -c "from PyQt6.QtWidgets import QApplication; from PyQt6.QtGui import QImage, QPainter; from PyQt6.QtCore import Qt; import bunny_pet; app = QApplication([]); img = QImage(128, 128, QImage.Format.Format_RGBA8888); img.fill(Qt.GlobalColor.transparent); p = QPainter(img); p.translate(64, 68); bunny_pet.draw_pixel_bunny(p, px_size=5); p.end(); img.save('bunny_icon.png')"
           pyinstaller --noconfirm --onefile --windowed --name "BunnyPet" --icon="bunny_icon.png" bunny_pet.py
           $hash = (Get-FileHash -Algorithm SHA256 dist\BunnyPet.exe).Hash
           "$hash  BunnyPet.exe" | Out-File -Encoding ascii dist\BunnyPet.exe.sha256
