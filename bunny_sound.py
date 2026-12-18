@@ -117,3 +117,9 @@ def play_loaf_nap():
         (784, 784, 0.09, "triangle", 0),
         (659, 659, 0.16, "triangle", 6),
     ], volume=0.22)
+
+def play_bunny_thump():
+    _synth_and_play([
+        (260, 120, 0.08, "noise", 0),
+        (310, 180, 0.11, "pulse25", 45),
+    ], volume=0.25)
