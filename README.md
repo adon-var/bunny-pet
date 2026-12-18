@@ -37,7 +37,7 @@ A retro 16-bit pixel-art **Bunny** desktop companion and **Carrot Meadow Dash** 
 ## Run from Source (Linux / Windows / macOS)
 
 ```bash
-git clone https://github.com
+git clone https://github.com/adon-var/bunny-pet.git
 cd bunny-pet
 python3 -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
