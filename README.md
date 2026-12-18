@@ -6,7 +6,7 @@ A retro 16-bit pixel-art **Bunny** desktop companion and **Carrot Meadow Dash** 
 
 ## Quick Start for Windows (1-Click Download — No Coding Required)
 
-1. **[Click Here to Download BunnyPet.exe for Windows](https://github.com)** (or visit the [Releases Page](https://github.com)).
+1. **[Click Here to Download BunnyPet.exe for Windows](https://github.com)** (or visit the [Releases Page](https://github.com/releases)).
 2. Double-click **`BunnyPet.exe`** to launch your bunny onto the taskbar (if Windows SmartScreen prompts once, click **More info** -> **Run anyway**).
 3. *(Optional Security Check)* Verify download integrity against **`BunnyPet.exe.sha256`** in PowerShell:
    ```powershell
